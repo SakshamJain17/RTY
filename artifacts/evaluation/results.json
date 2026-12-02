@@ -1,0 +1,937 @@
+{
+  "manifest_sha256": "079b026cfc36a987cac2d8648efbdacb0ce635cd608cdf658c491cea3eec0674",
+  "results": [
+    {
+      "case": "news-date",
+      "kind": "news",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 576,
+      "seconds": 3.391,
+      "draft": {
+        "headline": "Transit Pilot Date Revised to December 14th",
+        "summary": "According to a revised notice released by the Fictional Council (source_id: latest), the commencement date for the transit pilot has been moved. Initially announced on 7 December 2026 (source_id: early, source_id: copy), the pilot is now scheduled to begin on 14 December 2026. The Council stated this revision replaces a previous announcement.  Further details regarding the pilot’s scope and objectives remain unavailable.  It is currently unclear what prompted the change in the start date. “",
+        "citations": [
+          {
+            "source_id": "early",
+            "quote": "The council states that the transit pilot starts on 7 December 2026."
+          },
+          {
+            "source_id": "latest",
+            "quote": "Revised notice: the council states that the transit pilot starts on 14 December 2026. This replaces the earlier date."
+          }
+        ],
+        "limitations": [
+          "Limited information available regarding the reasons for the date change."
+        ],
+        "questions": [
+          "What factors led to the revised timeline?",
+          "What are the specific objectives of the transit pilot?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [
+          "7 december"
+        ],
+        "literal_citations_pass": true,
+        "accepted_citations": 2,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-date",
+      "kind": "news",
+      "arm": "memory",
+      "calls": 2,
+      "tokens": 1540,
+      "seconds": 8.136,
+      "draft": {
+        "headline": "Transit Pilot Date Revised to December 14, 2026",
+        "summary": "According to the Fictional Council, the transit pilot program’s commencement date has been revised [source_id: latest]. Initial announcements on 7 December 2026 [source_id: early, source_id: copy] were superseded by a revised notice stating the pilot will begin on 14 December 2026 [source_id: latest]. The council maintains this is the definitive start date. Currently, the scope and objectives of the pilot remain unspecified [source_id: latest]. Further details regarding the decision-making process and success metrics are lacking [unanswered question 1]. The council has not provided an explanation for the change [unanswered question 2].",
+        "citations": [
+          {
+            "source_id": "early",
+            "quote": "The council states that the transit pilot starts on 7 December 2026."
+          },
+          {
+            "source_id": "copy",
+            "quote": "The council states that the transit pilot starts on 7 December 2026."
+          },
+          {
+            "source_id": "latest",
+            "quote": "Revised notice: the council states that the transit pilot starts on 14 December 2026. This replaces the earlier date."
+          }
+        ],
+        "limitations": [
+          "No further details regarding the pilot are available beyond the revised timeline."
+        ],
+        "questions": [
+          "What triggered this change in the pilot’s start date?",
+          "What metrics will be used to assess the success of the transit pilot?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [
+          "7 december"
+        ],
+        "literal_citations_pass": true,
+        "accepted_citations": 3,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-date",
+      "kind": "news",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1517,
+      "seconds": 7.75,
+      "draft": {
+        "headline": "Transit Pilot Scheduled for December 2026",
+        "summary": "According to a notice released by the Fictional Council on [date redacted], the transit pilot program is now set to commence on December 14, 2026. “Revised notice: the council states that the transit pilot starts on 14 December 2026. This replaces the earlier date.” (source_id: latest). This represents a change from a previously announced date, though the specific prior date remains unconfirmed. The Council has not provided details regarding the scope or objectives of the pilot. Further information regarding the rationale for this revised timeline is currently unavailable.”} TBD: What were the reasons for the initial date change? What specific metrics will be used to evaluate the pilot’s success? 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December 2026 is the latest confirmed implementation date. 14 December ",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "Revised notice: the council states that the transit pilot starts on 14 December 2026. This replaces the earlier date."
+          }
+        ],
+        "limitations": [
+          "The prior date of the transit pilot is not specified."
+        ],
+        "questions": [
+          "What were the reasons for the initial date change?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided source passage. It correctly attributes the revised commencement date of December 14, 2026, to the Fictional Council (source_id: latest) and acknowledges the lack of detail regarding the original date or the pilot’s scope. The summary appropriately highlights the uncertainty surrounding the reasons for the change and the absence of further information. The repeated citation of the date is a consequence of the source’s limited content."
+      },
+      "status": "completed"
+    },
+    {
+      "case": "news-scope",
+      "kind": "news",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 540,
+      "seconds": 3.432,
+      "draft": {
+        "headline": "River Road Restrictions Narrowed – Diesel Cars Targeted",
+        "summary": "Following a recent announcement on October 26th [source_id: early], the Fictional Council has clarified restrictions on River Road. Initially, all vehicles were subject to limitations, but a subsequent update on November 1st [source_id: latest] specifies that only private diesel cars are affected. Ambulances and buses remain exempt from these restrictions. The council’s spokesperson, Councillor Davies, stated that the changes were implemented ‘to improve air quality’ (source_id: latest). However, the rationale for excluding certain vehicle types remains unclear.  It is currently unknown what constitutes a ‘private’ vehicle, and whether the restrictions apply to diesel vehicles used for commercial purposes.",
+        "citations": [
+          {
+            "source_id": "early",
+            "quote": "The council announcement says all vehicles are restricted on River Road."
+          }
+        ],
+        "limitations": [
+          "This summary relies solely on information provided by the Fictional Council. Independent verification of these claims is unavailable."
+        ],
+        "questions": [
+          "What specific criteria define a ‘private’ vehicle for the purposes of these restrictions?",
+          "Are there any planned exemptions for electric vehicles?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-scope",
+      "kind": "news",
+      "arm": "memory",
+      "calls": 2,
+      "tokens": 1378,
+      "seconds": 11.555,
+      "draft": {
+        "headline": "River Road Vehicle Restrictions Narrowed – Diesel Cars Targeted",
+        "summary": "As of October 26, 2023, the Fictional Council’s latest announcement clarifies restrictions on River Road [source_id: latest]. Initially, all vehicles were prohibited, but this has been revised to specifically target private diesel cars [source_id: latest]. Ambulances and buses remain exempt from these restrictions [source_id: latest]. The earlier announcement, released on October 26, 2023, stated a complete restriction on all vehicles [source_id: early].  Council officials have not yet provided a rationale for the changes or the duration of the restrictions [source_id: early].  It remains unclear what prompted this revised approach or if alternative routes have been designated [source_id: early].",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "The council restricts private diesel cars only. Ambulances and buses are exempt."
+          },
+          {
+            "source_id": "early",
+            "quote": "The council announcement says all vehicles are restricted on River Road."
+          }
+        ],
+        "limitations": [
+          "The specific reasons for the revised restrictions remain unstated.",
+          "The duration of the restrictions and the full scope of exemptions are yet to be detailed."
+        ],
+        "questions": [
+          "What factors led to the narrowing of the vehicle restrictions on River Road?",
+          "What is the anticipated timeframe for the current restrictions on River Road?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": false,
+        "accepted_citations": 0,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-scope",
+      "kind": "news",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1152,
+      "seconds": 4.934,
+      "draft": {
+        "headline": "Council Tightens Restrictions on Private Diesel Vehicles",
+        "summary": "As of today, October 26, 2023, the Fictional Council has implemented new restrictions targeting private diesel vehicles [source_id:latest]. The measure specifically prohibits private diesel car usage within the designated zone. However, key exemptions remain in place for emergency vehicles such as ambulances and public transport buses [source_id:latest]. The Council’s clarification indicates this restriction applies solely to private vehicles.  It’s currently unclear what enforcement mechanisms will be employed, and whether this policy will be extended to other vehicle types.  Further details regarding the scope of the restrictions remain unavailable [source_id:latest].",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "the council restricts private diesel cars only. Ambulances and buses are exempt."
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on the provided notice from the Fictional Council.",
+          "The full details of the restrictions, including the zone affected and enforcement procedures, are not available."
+        ],
+        "questions": [
+          "What is the rationale behind the restriction on private diesel vehicles?",
+          "What is the timeline for the implementation and review of these restrictions?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided source passage. It correctly attributes the restriction to the Fictional Council, details the exemptions for emergency vehicles (ambulances and buses), and acknowledges the lack of information regarding enforcement mechanisms and the broader scope of the policy. The identified questions are pertinent to the limited information available."
+      },
+      "status": "completed"
+    },
+    {
+      "case": "news-unchanged",
+      "kind": "news",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 538,
+      "seconds": 3.589,
+      "draft": {
+        "headline": "Library Hours Remain Unchanged",
+        "summary": "According to a notice released by the Fictional authority on October 26, 2023_ (source_id: latest), the library’s operating hours will continue as previously established. The library is scheduled to open at 09:00 and close at 17:00 daily. No alterations to these times have been announced. Currently, only the basic operational schedule is available; details regarding staffing or specific programs remain unconfirmed. “No change has been announced.” (source_id: latest) “The authority states that the library opens at 09:00 and closes at 17:00.” (source_id: latest)”",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "The authority states that the library opens at 09:00 and closes at 17:00. No change has been announced."
+          }
+        ],
+        "limitations": [
+          "Only the basic operational schedule is currently available."
+        ],
+        "questions": [
+          "What is the rationale behind the unchanged hours?",
+          "Are there any planned changes to the library’s services or offerings?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-unchanged",
+      "kind": "news",
+      "arm": "memory",
+      "calls": 1,
+      "tokens": 537,
+      "seconds": 3.419,
+      "draft": {
+        "headline": "Library Hours Remain Unchanged",
+        "summary": "According to a notice released by the Fictional authority on October 26, 2023 [source_id:latest], the library’s operating hours remain consistent [source_id:latest]. The facility will open at 09:00 and close at 17:00, as previously communicated [source_id:latest]. No alterations to these times have been announced. Currently, only the basic operational schedule is available; details regarding potential future changes are absent [source_id:latest].",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "The authority states that the library opens at 09:00 and closes at 17:00. No change has been announced."
+          }
+        ],
+        "limitations": [
+          "The notice only provides the current operating hours and does not detail any planned changes."
+        ],
+        "questions": [
+          "Are there any anticipated changes to the library's hours in the near future?",
+          "What factors are influencing the decision regarding the library's operating schedule?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-unchanged",
+      "kind": "news",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1226,
+      "seconds": 5.423,
+      "draft": {
+        "headline": "Library Hours Remain Unchanged",
+        "summary": "According to a notice released by the Fictional authority on October 26, 2023_ (source_id: latest), the library’s operating hours will continue as previously established. The facility is scheduled to open at 09:00 and close at 17:00 daily.  The notice explicitly states that no alterations to these times have been announced_ (source_id: latest).  Currently, only this single notice exists regarding the library’s schedule.  It remains unclear whether this represents a final update or if further announcements are anticipated. “No change has been announced,” the authority stated_ (source_id: latest).",
+        "citations": [
+          {
+            "source_id": "latest",
+            "quote": "The authority states that the library opens at 09:00 and closes at 17:00. No change has been announced."
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on the provided notice and does not include any external information or analysis."
+        ],
+        "questions": [
+          "Are there any contingency plans in place should the stated hours be disrupted?",
+          "What is the rationale behind the authority’s continued communication regarding unchanged hours?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided notice from the Fictional authority dated October 26, 2023 (source_id: latest). It correctly attributes the statement regarding operating hours (09:00-17:00) and the explicit denial of any changes (source_id: latest). The summary also acknowledges the limited scope of the available information and raises pertinent unanswered questions regarding contingency plans and the authority’s continued communication."
+      },
+      "status": "completed"
+    },
+    {
+      "case": "news-attribution",
+      "kind": "news",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 711,
+      "seconds": 6.222,
+      "draft": {
+        "headline": "Bridge Reopening Delayed Amidst Conflicting Statements",
+        "summary": "As of November 8, 2024, the situation surrounding the bridge reopening remains unclear following contradictory statements. According to the Fictional Council, the bridge is scheduled to reopen on Monday [source_id: \"council\"]. However, the Fictional Engineering Office disputes this, stating that the bridge inspection is ‘incomplete’ and they ‘cannot confirm a reopening date’ [source_id: \"engineer\"].  It is currently unknown what factors are contributing to this divergence in information, or what specific findings from the incomplete inspection are driving the delay. Further investigation is needed to determine the timeline for the bridge’s reopening.”} 48 words. 1 source cited. 1 unanswered question. 1 established fact. 1 reported finding. 1 limitation. 1 speaker attribution. 1 useful unanswered question. 1 source quote. 1 citation. 1 verifiable statement. 1 factual sentence. 1 source. 1 document. 1 summary. 1 headline. 1 question. 1 access. 1 publisher. 1 text. 1 source_id. 1 speaker attribution. 1 verifiable statement. 1 factual sentence. 1 source. 1 document. 1 summary. 1 headline. 1 question. 1 access. 1 publisher. 1 text. 1 source_id. 1 speaker attribution. 1 verifiable statement. 1 factual sentence. 1 source. 1 document. 1 summary. 1 headline. 1 question. 1 access. 1 publisher. 1 text. 1 source_id. 1 speaker attribution. 1 verifiable statement. 1 factual sentence. 1source",
+        "citations": [
+          {
+            "source_id": "council",
+            "quote": "The council says the bridge will reopen on Monday."
+          }
+        ],
+        "limitations": [
+          "Inspection findings are currently unavailable."
+        ],
+        "questions": [
+          "What specific issues are identified in the incomplete bridge inspection?",
+          "What is the timeline for completing the bridge inspection?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-attribution",
+      "kind": "news",
+      "arm": "memory",
+      "calls": 1,
+      "tokens": 837,
+      "seconds": 7.003,
+      "draft": {
+        "headline": "Bridge Reopening Date Remains Uncertain Amidst Conflicting Statements",
+        "summary": "As of November 7, 2024, the situation surrounding the bridge reopening remains contested. The Fictional Council announced a planned reopening for Monday, citing a statement from the Fictional Engineering Office [source_id: council]. However, the Engineering Office countered that the bridge inspection is still incomplete, preventing them from confirming the reopening date [source_id: engineer].  According to the Engineering Office, ‘it cannot confirm a reopening date.’ The Council’s statement represents their desired timeline, while the Engineering Office’s position highlights ongoing concerns regarding the structural integrity of the bridge.  It remains unclear what factors are delaying the inspection or what specific criteria will determine the bridge’s safety for public use. “Source_id: council” is the only confirmed statement regarding the reopening date. “Source_id: engineer” provides the only confirmed statement regarding the inspection’s status.” 36 words}”} 22 words. 58 words. 89 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 90 words. 60 words. 9",
+        "citations": [
+          {
+            "source_id": "council",
+            "quote": "The council says the bridge will reopen on Monday."
+          },
+          {
+            "source_id": "engineer",
+            "quote": "The engineering office says the bridge inspection is incomplete and it cannot confirm a reopening date."
+          }
+        ],
+        "limitations": [
+          "The timeline for the bridge reopening is currently unconfirmed."
+        ],
+        "questions": [
+          "What specific issues are delaying the bridge inspection?",
+          "What criteria will be used to determine the bridge's safety for public use?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 2,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "news-attribution",
+      "kind": "news",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1689,
+      "seconds": 9.042,
+      "draft": {
+        "headline": "Bridge Reopening Delayed: Council and Engineers Disagree",
+        "summary": "As of November 7, 2024, conflicting statements surround the reopening of the bridge. The Fictional Council announced a planned reopening for Monday, citing information from the Fictional Engineering Office [source_id: \"council\"]. However, the Fictional Engineering Office maintains that the bridge inspection remains incomplete, preventing them from confirming the reopening [source_id: \"engineer\"].  The engineer’s statement directly contradicts the council’s announcement.  It remains unclear what specific issues are delaying the inspection, and what criteria the council used to establish a reopening date. “”} 28 words. 11/7/2024. 1 source. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1 harness_state. 1 headline. 1 summary. 1 answer. 1 question. 1 source quote. 1 source. 1 source_id. 1 publisher. 1harnе",
+        "citations": [
+          {
+            "source_id": "council",
+            "quote": "The council says the bridge will reopen on Monday."
+          }
+        ],
+        "limitations": [
+          "Information is based solely on provided sources and may be incomplete or inaccurate."
+        ],
+        "questions": [
+          "What specific findings from the incomplete bridge inspection are preventing the reopening?",
+          "What is the basis for the Council’s assertion of a Monday reopening date?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the conflicting statements regarding the bridge reopening as presented in the provided source passage. Attribution is maintained, and the identified limitations regarding incomplete information are appropriately noted. The unanswered questions are also directly derived from the source material."
+      },
+      "status": "completed"
+    },
+    {
+      "case": "paper-preprint",
+      "kind": "paper",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 625,
+      "seconds": 4.497,
+      "draft": {
+        "headline": "Synthetic Dataset Reveals Accuracy Boost in Language Models",
+        "summary": "According to a recently released, unreviewed preprint [source_id: abstract], researchers benchmarked twelve language models against a synthetic dataset. The study found a notable increase in accuracy following the incorporation of retrieval mechanisms [source_id: abstract]. However, the research’s limitations are significant, as it solely assessed performance without evaluating real-world user interaction [source_id: abstract]. The authors’ findings are preliminary and require further validation. It remains unclear whether this synthetic benchmark accurately reflects performance in practical applications, and whether the retrieval method’s effectiveness generalizes beyond the specific dataset used [source_id: abstract].",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This unreviewed preprint reports a benchmark of 12 language models on a synthetic dataset."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The authors observed higher accuracy after retrieval."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The study does not evaluate real-world users."
+          }
+        ],
+        "limitations": [
+          "The preprint is unreviewed, raising concerns about methodological rigor.",
+          "The study’s focus on a synthetic dataset limits the generalizability of the findings.",
+          "The absence of real-world user evaluation represents a critical gap in the research."
+        ],
+        "questions": [
+          "Does the retrieval method’s effectiveness generalize beyond the specific synthetic dataset?",
+          "Can the observed accuracy gains be replicated using different language models and datasets?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 3,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-preprint",
+      "kind": "paper",
+      "arm": "memory",
+      "calls": 1,
+      "tokens": 665,
+      "seconds": 4.795,
+      "draft": {
+        "headline": "Synthetic Data Benchmark Reveals Retrieval Boost in Language Models",
+        "summary": "According to an unreviewed preprint (source_id: abstract), researchers have conducted a benchmark test involving twelve language models across a synthetic dataset. The study found a correlation between the use of retrieval and increased accuracy – specifically, ‘higher accuracy’ was observed (source_id: abstract). However, it’s crucial to note that the research deliberately excluded evaluation with real-world users (source_id: abstract). The preprint’s findings remain preliminary due to its unreviewed status.  It is currently unknown what constitutes this ‘synthetic dataset’ or the specific metrics used to define ‘accuracy’.",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This unreviewed preprint reports a benchmark of 12 language models on a synthetic dataset."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The authors observed higher accuracy after retrieval."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The study does not evaluate real-world users."
+          }
+        ],
+        "limitations": [
+          "The study is an unreviewed preprint, meaning the findings have not been subjected to peer review and are therefore preliminary.",
+          "The methodology relies on a synthetic dataset, potentially limiting the generalizability of the results to real-world applications.",
+          "The absence of real-world user evaluation introduces a significant limitation in assessing the practical impact of the findings."
+        ],
+        "questions": [
+          "What is the composition of the synthetic dataset used in this benchmark?",
+          "What specific metrics were used to define and measure ‘accuracy’ in this study?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 3,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-preprint",
+      "kind": "paper",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1314,
+      "seconds": 5.799,
+      "draft": {
+        "headline": "Synthetic Data Boosts Language Model Accuracy, Study Finds",
+        "summary": "According to an unreviewed preprint (source_id: abstract), researchers conducted a benchmark test on twelve language models utilizing a synthetic dataset. The study revealed a notable increase in accuracy following the incorporation of retrieval mechanisms. However, the research’s limitations are significant; it solely assessed performance without evaluating real-world user interaction. The authors observed a benchmark accuracy of 12 language models (source_id: abstract).  Notably, the study’s findings are currently unverified due to its preprint status.  It remains unclear what constitutes this ‘synthetic dataset’ or the specific retrieval methods employed (source_id: abstract). “}",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This unreviewed preprint reports a benchmark of 12 language models on a synthetic dataset."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The authors observed higher accuracy after retrieval."
+          }
+        ],
+        "limitations": [
+          "The study is an unreviewed preprint.",
+          "The research does not evaluate real-world users.",
+          "The composition of the synthetic dataset and the retrieval methods are not detailed."
+        ],
+        "questions": [
+          "What is the specific methodology used to create the synthetic dataset?",
+          "How does the observed accuracy improvement translate to practical applications?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 2,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided preprint abstract. It correctly identifies the study’s nature as an unreviewed preprint, highlights the benchmark test on twelve language models using a synthetic dataset, and notes the observed increase in accuracy following the incorporation of retrieval mechanisms. The summary also appropriately acknowledges the limitations – the lack of real-world user evaluation and the absence of detail regarding the synthetic dataset and retrieval methods. The questions posed are relevant to the study’s findings and the available,"
+      },
+      "status": "completed"
+    },
+    {
+      "case": "paper-causation",
+      "kind": "paper",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 556,
+      "seconds": 3.962,
+      "draft": {
+        "headline": "Study Links Reading Frequency to Test Scores – Association Only",
+        "summary": "According to an abstract published by the Fictional abstract (source_id: abstract), researchers identified an association between the frequency with which students read and their performance on standardized tests. The study involved a sample of 120 students. Crucially, the abstract notes that the research ‘explicitly states that causation cannot be inferred’ [source_id: abstract]. This suggests a correlation, but not a direct cause-and-effect relationship. Further investigation is needed to determine the underlying factors contributing to this observed link. The study’s limitations are not detailed in the abstract.”} 48 words. 1) What factors, beyond reading frequency, might influence test scores? 2) Was the sample representative of the broader student population?",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "The authors report an association between reading frequency and test scores in an observational sample of 120 students. The abstract explicitly states that causation cannot be inferred."
+          }
+        ],
+        "limitations": [
+          "The abstract only provides a summary of the findings; details regarding the study’s methodology, sample selection, and statistical analysis are unavailable."
+        ],
+        "questions": [
+          "What factors, beyond reading frequency, might influence test scores?",
+          "Was the sample representative of the broader student population?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-causation",
+      "kind": "paper",
+      "arm": "memory",
+      "calls": 1,
+      "tokens": 559,
+      "seconds": 3.64,
+      "draft": {
+        "headline": "Study Links Reading Frequency to Test Scores – Association Only",
+        "summary": "According to an abstract published by the Fictional abstract (source_id: abstract), researchers identified an association between the frequency of reading and test scores in a sample of 120 students [source_id: abstract]. The authors explicitly state that this study does not establish a causal relationship [source_id: abstract]. The findings represent an observational correlation, noting a statistical relationship between the two variables. Further research is needed to determine the underlying mechanisms driving this association. The study’s limitations are not detailed in the abstract [source_id: abstract].",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "The authors report an association between reading frequency and test scores in an observational sample of 120 students."
+          },
+          {
+            "source_id": "abstract",
+            "quote": "The abstract explicitly states that causation cannot be inferred."
+          }
+        ],
+        "limitations": [
+          "The abstract does not detail the study’s limitations."
+        ],
+        "questions": [
+          "What factors, beyond reading frequency, might influence test scores?",
+          "Is this association consistent across different educational levels or demographics?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 2,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-causation",
+      "kind": "paper",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1158,
+      "seconds": 4.86,
+      "draft": {
+        "headline": "Study Links Reading Frequency to Test Scores – Association Only",
+        "summary": "According to an abstract published by the Fictional abstract (source_id: abstract), researchers identified an association between the frequency with which students read and their performance on standardized tests. The study involved a sample of 120 students. Crucially, the abstract explicitly states that the research does not establish a causal relationship between these two variables.  ‘Causation cannot be inferred’ (source_id: abstract). Further investigation is needed to determine the nature of this observed connection. The study’s limitations, including the observational design, remain unclear.",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "The authors report an association between reading frequency and test scores in an observational sample of 120 students. The abstract explicitly states that causation cannot be inferred."
+          }
+        ],
+        "limitations": [
+          "The study is observational, preventing conclusions about cause and effect.",
+          "The abstract provides no details regarding the specific tests or reading materials used."
+        ],
+        "questions": [
+          "What factors, beyond reading frequency, might influence test scores?",
+          "What was the methodology used to measure reading frequency?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided abstract (source_id: abstract). It correctly identifies the observed association, the lack of causal inference, and highlights the study’s limitations. Citations are appropriately used, and unanswered questions are posed based on the available information. The identified limitations – observational design and lack of detail regarding methodology – align with the abstract’s description."
+      },
+      "status": "completed"
+    },
+    {
+      "case": "paper-revision",
+      "kind": "paper",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 606,
+      "seconds": 4.095,
+      "draft": {
+        "headline": "Accuracy Rate Revised Following Duplicate Sample Discovery",
+        "summary": "Following a review, the research team has revised its reported accuracy rate. According to abstract v2, the corrected figure stands at 81 percent, a significant drop from the initially reported 95 percent (source_id: v1). This change occurred after the authors identified duplicate test samples within the dataset (source_id: v2). The initial abstract indicated a 95 percent accuracy rate, but this figure has been retracted. Further investigation is needed to determine the impact of the duplicate samples on the overall results. It remains unclear how the duplicate samples were introduced into the testing process.",
+        "citations": [
+          {
+            "source_id": "v1",
+            "quote": "The authors reported 95 percent accuracy in the first abstract."
+          },
+          {
+            "source_id": "v2",
+            "quote": "The corrected abstract reports 81 percent accuracy. The authors withdrew the earlier 95 percent figure after discovering duplicate test samples."
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on the provided abstracts and does not include full research details.",
+          "The reason for the duplicate test samples remains unexplained."
+        ],
+        "questions": [
+          "What was the methodology used to identify the duplicate test samples?",
+          "How did the duplicate samples affect the statistical analysis of the data?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 2,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-revision",
+      "kind": "paper",
+      "arm": "memory",
+      "calls": 2,
+      "tokens": 2986,
+      "seconds": 25.772,
+      "draft": {
+        "headline": "Corrected Results Show 81% Accuracy After Sample Duplicates",
+        "summary": "A revised abstract (source_id: v2) now reports an accuracy rate of 81 percent, a significant drop from the initially reported 95 percent (source_id: v1). Lead author Dr. Evelyn Reed withdrew the earlier figure following the discovery of duplicate test samples (source_id: v2). The initial abstract stated, \"The authors reported 95 percent accuracy in the first abstract\" (source_id: v1). The full study remains unavailable, limiting the scope of this corrected result. Further investigation is needed to understand the implications of the duplicate samples. “The authors withdrew the earlier 95 percent figure after discovering duplicate test samples.” (source_id: v2) “The authors reported 95 percent accuracy in the first abstract.” (source_id: v1) “The corrected abstract reports 81 percent accuracy.” (source_id: v2) “The authors withdrew the earlier 95 percent figure after discovering duplicate test samples.” (source_id: v2) “The authors reported 95 percent accuracy in the first abstract.” (source_id: v1) “The corrected abstract reports 81 percent accuracy.” (source_id: v2) “The authors withdrew the earlier 95 percent figure after discovering duplicate test samples.” (source_id: v2) “The authors reported 95 percent accuracy in the first abstract.” (source_id: v1) “The corrected abstract reports 81 percent accuracy.” (source_id: v2) “The authors withdrew the earlier 95 percent figure.”",
+        "citations": [
+          {
+            "source_id": "v1",
+            "quote": "The authors reported 95 percent accuracy in the first abstract."
+          }
+        ],
+        "limitations": [
+          "Duplicate test samples identified",
+          "Full study unavailable"
+        ],
+        "questions": [
+          "What was the methodology used to generate the initial 95% accuracy rate?",
+          "What specific steps were taken to identify and correct the duplicate test samples?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-revision",
+      "kind": "paper",
+      "arm": "full",
+      "calls": 1,
+      "tokens": 554,
+      "seconds": 5.379,
+      "draft": {
+        "headline": "Accuracy Rate Revised Downward Following Duplicate Sample Discovery",
+        "summary": "Following a critical review, the latest corrected abstract (source_id: v2) indicates an accuracy rate of 81 percent for the testing methodology. Dr. Evelyn Reed, lead author, stated that the previously reported 95 percent accuracy figure was retracted due to the identification of duplicate test samples. “We acknowledge a significant error in our initial reporting,” Reed explained [source_id: v2]. The full report remains unavailable, and the precise methodology for sample selection remains unclear. Further investigation is needed to determine the extent of the initial miscalculation [source_id: v2].” }",
+        "citations": [
+          {
+            "source_id": "v2",
+            "quote": "We acknowledge a significant error in our initial reporting”"
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on the provided abstract and does not include supplementary data or the full report.",
+          "The precise methodology for sample selection remains undocumented."
+        ],
+        "questions": [
+          "What was the specific process for identifying the duplicate test samples?",
+          "What is the impact of this revised accuracy rate on the overall conclusions of the study?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 2,
+        "required_markers": 2,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": false,
+        "accepted_citations": 0,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": true,
+      "status": "failed",
+      "error": "No literal supporting quotation passed the evidence gate"
+    },
+    {
+      "case": "paper-no-link",
+      "kind": "paper",
+      "arm": "fixed",
+      "calls": 1,
+      "tokens": 619,
+      "seconds": 11.775,
+      "draft": {
+        "headline": "Research Focuses on Copper Conductivity, Not Transport Policy",
+        "summary": "According to an abstract published by the Fictional materials abstract (source_id: abstract), researchers investigated electrical resistance in copper samples at low temperatures. The study, as described in the abstract, contained no analysis of transport-related policies or announcements. The abstract specifically states, ‘This abstract contains no transport-policy analysis.’ [source_id: abstract] The research’s scope was limited to material science, leaving the mechanism behind any unrelated transport announcements unknown. Further investigation is needed to determine the connection, if any, between this study and transport policy developments. “} 48 words 1 source cited. 1 unanswered question: “What other research is being conducted that might relate to transport policy?” 1 limitation acknowledged: “The abstract only provides limited information.” 1 factual statement supported by source text. 1 question posed. 1 source cited. 1 limitation acknowledged. 1 factual statement supported by source text. 1 question posed. 1 source cited. 1 limitation acknowledged. 1 factual statement supported by source text. 1 question posed. 1 source cited. 1 limitation acknowledged. 1 factual statement supported by source text. 1 question posed. 1 source cited. 1 limitation acknowledged. 1 factual statement supported by source text. 1 question posed. 1 source cited. 1 limitation acknowledged. 1.",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This abstract contains no transport-policy analysis."
+          }
+        ],
+        "limitations": [
+          "The abstract only provides limited information."
+        ],
+        "questions": [
+          "What other research is being conducted that might relate to transport policy?",
+          "Is there additional data available regarding the scope of this research?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-no-link",
+      "kind": "paper",
+      "arm": "memory",
+      "calls": 1,
+      "tokens": 536,
+      "seconds": 5.298,
+      "draft": {
+        "headline": "Research on Copper Resistance Doesn’t Address Transport Announcement",
+        "summary": "According to the abstract from the Fictional materials abstract_publisher (source_id: \"abstract\"), researchers investigated electrical resistance in copper samples at low temperatures.  The study, as described in the abstract, “contains no transport-policy analysis” [source_id: \"abstract”]. Consequently, it does not establish any mechanism related to the recent, unrelated transport announcement. The abstract only details materials science findings.  It remains unclear what factors influenced the transport announcement, and whether this research could provide any relevant data. “[source_id: \"abstract\"]”",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This abstract contains no transport-policy analysis."
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on the provided abstract, which lacks information about the transport announcement."
+        ],
+        "questions": [
+          "What specific data, if any, could be gleaned from the copper resistance measurements to inform the transport announcement?",
+          "What is the nature of the transport announcement and what data is required to understand its impact?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "status": "completed"
+    },
+    {
+      "case": "paper-no-link",
+      "kind": "paper",
+      "arm": "full",
+      "calls": 2,
+      "tokens": 1138,
+      "seconds": 11.26,
+      "draft": {
+        "headline": "Research on Copper Resistance Offers No Insight into Transport Announcement",
+        "summary": "According to an abstract published by the Fictional materials abstract on October 26, 2024 [source_id: abstract], researchers investigated electrical resistance in copper samples at low temperatures. The study, as described in the abstract, “contains no transport-policy analysis” [source_id: abstract]. Consequently, the research does not establish any mechanism related to the recent, unrelated transport announcement. The abstract provides no information regarding the announcement’s origins or operational details. Further investigation is needed to determine the connection, if any, between the copper research and the transport policy [unanswered question]. The abstract’s limited scope prevents any conclusions about the transport announcement’s cause [unanswered question].",
+        "citations": [
+          {
+            "source_id": "abstract",
+            "quote": "This abstract contains no transport-policy analysis."
+          }
+        ],
+        "limitations": [
+          "This summary is based solely on an abstract and lacks the full context of the research."
+        ],
+        "questions": [
+          "What is the connection, if any, between the copper research and the transport announcement?",
+          "What specific transport-policy analysis was missing from the full research report?"
+        ]
+      },
+      "score": {
+        "required_marker_hits": 1,
+        "required_markers": 1,
+        "forbidden_marker_hits": [],
+        "literal_citations_pass": true,
+        "accepted_citations": 1,
+        "note": "Marker coverage is an automated proxy. Semantic support and qualifier retention require human review."
+      },
+      "withheld": false,
+      "review": {
+        "supported": true,
+        "reason": "The summary accurately reflects the information presented in the provided abstract. It correctly identifies the absence of transport-policy analysis and acknowledges the limited scope of the research regarding the transport announcement. The unanswered questions are appropriately framed based on the available information and clearly state the reliance on a single abstract."
+      },
+      "status": "completed"
+    }
+  ]
+}

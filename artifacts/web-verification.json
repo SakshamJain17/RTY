@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "widths": [
+    390,
+    768,
+    1280
+  ],
+  "javascript_errors": [],
+  "checks": [
+    "landing entry",
+    "gesture music",
+    "quiet entry",
+    "real-model replay",
+    "immediate stale edition",
+    "revised summary",
+    "cited followup",
+    "saved navigation",
+    "preferences",
+    "responsive overflow"
+  ],
+  "video_save_note": "Original capture recovered from the saved WebM after browser-close save failure."
+}

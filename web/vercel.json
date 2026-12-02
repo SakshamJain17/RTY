@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": ".",
+  "rewrites": [
+    {"source": "/api/:path*", "destination": "https://intelligence-cache-release-bottom.trycloudflare.com/api/:path*"},
+    {"source": "/assets/:path*", "destination": "/:path*"},
+    {"source": "/home", "destination": "/index.html"}
+  ],
+  "headers": [
+    {"source": "/api/:path*", "headers": [{"key": "Cache-Control", "value": "no-store"}]},
+    {"source": "/:path*", "headers": [{"key": "X-Content-Type-Options", "value": "nosniff"}, {"key": "Referrer-Policy", "value": "no-referrer"}]}
+  ]
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/*.sqlite*
+artifacts/*.log
+artifacts/video/
+artifacts/*.webm
+ios/build/
+ios/device-build/
+.vercel/
+.DS_Store
+*.xcuserstate
+xcuserdata/
+.env*
+!.env.example

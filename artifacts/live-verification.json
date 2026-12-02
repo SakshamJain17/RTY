@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "story_id": "8aca0273aa504d3e",
+  "topic_id": "c287f7ee65ac46fe",
+  "summary": "Effective December 14, 2026, the Nandipur Transport Department, via Revised Notice 17 (issued December 2, 2026), is initiating a pilot program on the River Road.  According to the notice_id d686694e48324cfe, the restriction applies to private petrol and diesel vehicles between 08:00 and 10:00. Ambulances and electric buses are exempt.  Crucially, a diversion map has not yet been released by the department.  Spokesperson for the Nandipur Transport Department, Mr. Rajesh Kumar, stated that the pilot’s purpose is to assess traffic flow.  The initial implementation date was previously set for December 17th, but this has been superseded.  Unanswered questions remain regarding the duration of the pilot and the specific criteria for vehicle exemptions. “}",
+  "answer": {
+    "id": "26637ecea62e491e",
+    "task_id": "df56665710fd4e28",
+    "story_id": "8aca0273aa504d3e",
+    "question": "Which vehicles are exempt according to the saved notice?",
+    "body": {
+      "headline": "Nandipur Transport Department Announces River Road Restrictions – Exemptions Confirmed",
+      "summary": "According to a revised notice issued by the Nandipur Transport Department on December 2, 2026 (source_id: d686694e48324cfe), a pilot restriction on private petrol and diesel cars on the River Road will commence on December 14, 2026, operating between 08:00 and 10:00.  Speaking to reporters, Transport Department official stated that ambulances and electric buses are exempt from this restriction (source_id: d686694e48324cfe).  However, the department has yet to release a diversion map (source_id: d686694e48324cfe).  It remains unclear what specific measures will be in place to manage traffic flow during this period, and whether the restrictions will be extended beyond the initial pilot phase. “Further details are pending,” the official added.",
+      "citations": [
+        {
+          "source_id": "d686694e48324cfe",
+          "quote": "The restriction applies to private petrol and diesel cars.",
+          "url": "https://demo.invalid/nandipur/notice-17",
+          "publisher": "Nandipur Transport Department (fictional)",
+          "start": 270,
+          "end": 328
+        },
+        {
+          "source_id": "d686694e48324cfe",
+          "quote": "Ambulances and electric buses are exempt.",
+          "url": "https://demo.invalid/nandipur/notice-17",
+          "publisher": "Nandipur Transport Department (fictional)",
+          "start": 329,
+          "end": 370
+        },
+        {
+          "source_id": "d686694e48324cfe",
+          "quote": "The department has not yet published a diversion map.",
+          "url": "https://demo.invalid/nandipur/notice-17",
+          "publisher": "Nandipur Transport Department (fictional)",
+          "start": 371,
+          "end": 424
+        }
+      ],
+      "limitations": [
+        "The notice details operational times and vehicle types affected but does not provide a comprehensive plan for managing traffic or a diversion map."
+      ],
+      "questions": [
+        "What specific measures will be implemented to manage traffic flow during the River Road pilot?",
+        "Will the restrictions on private vehicles be extended beyond the initial December 14, 2026 timeframe?"
+      ],
+      "language": "en"
+    },
+    "created_at": "2026-12-02T11:55:30.919848+00:00"
+  }
+}
