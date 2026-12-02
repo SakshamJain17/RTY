@@ -4,7 +4,7 @@
 
 **Live backend / alternative demo:** https://intelligence-cache-release-bottom.trycloudflare.com
 
-**Demo video:** [Recorded 82-second workflow](artifacts/judge-demo.mp4)
+**Demo video:** [Watch the 82-second workflow](https://aajtak-bytecoders.vercel.app/demo.mp4) · [repository copy](artifacts/judge-demo.mp4)
 
 **Local website:** http://127.0.0.1:8770
 

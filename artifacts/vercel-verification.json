@@ -1,0 +1,14 @@
+{
+  "url": "https://aajtak-bytecoders.vercel.app",
+  "passed": true,
+  "checks": [
+    "public landing without login",
+    "static assets",
+    "API proxy",
+    "real Ollama draft through Vercel",
+    "390/1280 widths",
+    "evaluation results"
+  ],
+  "javascript_errors": [],
+  "completed_task": "57cb78a8ee974ae5"
+}
